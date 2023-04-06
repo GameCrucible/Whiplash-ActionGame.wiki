@@ -4,7 +4,15 @@
 
 
 # Table of Contents
-
+- [Table of Contents](#table-of-contents)
+  * [Game Overview](#game-overview)
+    + [High Concept](#high-concept)
+  * [Game Features](#game-features)
+  * [Platform Requirements](#platform-requirements)
+  * [Game Objectives](#game-objectives)
+  * [Game Synopsis](#game-synopsis)
+    + [Setting](#setting)
+    + [Player's Role](#player-s-role)
 
 ## Game Overview
 * **Title:** Whiplash
@@ -14,12 +22,12 @@
 * **Target Market:** Experienced Gamers
 
 ### High Concept
-Whiplash is an action platformer where you'll need on your trusty grappling hook to defeat enemies and make it to the end of each level.
+Whiplash is an action platformer where you'll need your trusty grappling hook to defeat enemies and make it to the end of each level.
 
 ## Game Features
 * Traverse the game world with a grapple hook
 * Defeat enemies by using objects in your environment 
-* Collect chains to increase your grappler's range
+* Collect chains to increase your grapple's range
 * Use a crank to quickly move towards objects
 
 ## Platform Requirements
@@ -29,6 +37,6 @@ The objective of the game is to complete the level using your trusty grapple hoo
 
 ## Game Synopsis
 ### Setting
-In the Kingdom of Gloria a group of monsters has decided to attack the capital. Unfortunately most of the guards are on vacation. The King, with limited defenses, calls for aid. Fortunately a call arrives from a legendary Time Wizard.
+Evil robots have attacked the city, and you're the only one who can stop them. If scientists can get a flashdrive containing the anti-robot virus, they can stop this madness and save the city. 
 ### Player's Role
-The player, playing the Time Wizard, is charged with defending your king from the coming invasion. Using your magic you can move your limited defenses around, using time magic to slow time. 
+The player is the courier who must evade robots and traverse the city to deliver the flashdrive. All they have is a grappling hook, but that's all they need to make it to the scientists.
