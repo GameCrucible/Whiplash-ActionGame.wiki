@@ -25,7 +25,7 @@ Whiplash is an action platformer where you'll need on your trusty grappling hook
 ## Platform Requirements
 
 ## Game Objectives
-The objective of the game is to use traps, guards, and other defensive tools to defeat all the enemies before they reach the king. The attack only progresses as you move around the map, adding extra strategic depth.
+The objective of the game is to complete the level using your trusty grapple hook. Traverse the platforming challenges by swinging around and defeat enemies by grappling objects and hitting them with it.
 
 ## Game Synopsis
 ### Setting
