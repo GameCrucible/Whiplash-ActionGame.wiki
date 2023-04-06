@@ -1,5 +1,5 @@
 * **Title:** Whiplash
-* **Designers:** Sev Woodson, Christopher DePalma, Connor Touched, Zach Adams
+* **Designers:** Sev Woodson, Christopher DePalma, Connor Touchet, Zach Adams
 * **Document Date:** 4/5/2023
 
 
