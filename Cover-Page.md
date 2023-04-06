@@ -14,12 +14,13 @@
 * **Target Market:** Experienced Gamers
 
 ### High Concept
-
+Whiplash is an action platformer where you'll need on your trusty grappling hook to defeat enemies and make it to the end of each level.
 
 ## Game Features
 * Traverse the game world with a grapple hook
 * Defeat enemies by using objects in your environment 
 * Collect chains to increase your grappler's range
+* Use a crank to quickly move towards objects
 
 ## Platform Requirements
 
