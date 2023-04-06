@@ -28,7 +28,6 @@ Whiplash is an action platformer where you'll need your trusty grappling hook to
 * Traverse the game world with a grapple hook
 * Defeat enemies by using objects in your environment 
 * Collect chains to increase your grapple's range
-* Use a crank to quickly move towards objects
 
 ## Platform Requirements
 
