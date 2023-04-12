@@ -13,4 +13,5 @@ Unity Version: 2021.3.22f1
 # Class Assignments
 | Class Name | Description | Lead Designer | Completed? |
 | ---------- | ----------- | ------------- | ---------- |
-|  Player Movement| |  ||
+|PlayerMovement|Acts as a first-person player controller|Connor Touchet|Yes|
+|MouseLook|Allows the player to look around with the mouse|Connor Touchet|Yes|
