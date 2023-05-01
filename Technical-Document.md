@@ -16,3 +16,9 @@ Unity Version: 2021.3.22f1
 |PlayerMovement|Acts as a first-person player controller|Connor Touchet|Yes|
 |MouseLook|Allows the player to look around with the mouse|Connor Touchet|Yes|
 |GrappleStrafe|Allows the player to strafe while grappled|Connor Touchet|Yes|
+|EnemyDetect|--|--|--|
+|ProjectileDetection|--|--|--|
+|GrappleCollider|Handles the collision for the hook's line against enemies|Zachery Adams|Yes|
+|Grappler|Handles the grapple hook mechanics|Zachery Adams|Yes|
+|PlayerHitDetection|--|--|--|
+|RotateArm|Handles the rotation of the arm as the player swings|Zachery Adams|Yes|
