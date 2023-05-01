@@ -22,3 +22,9 @@ Unity Version: 2021.3.22f1
 |Grappler|Handles the grapple hook mechanics|Zachery Adams|Yes|
 |PlayerHitDetection|Resets the scene when the player is damaged|Christopher DePalma|Yes|
 |RotateArm|Handles the rotation of the arm as the player swings|Zachery Adams|Yes|
+
+# Coding Guidlines
+None.
+
+# Branching Policy
+When working on a mechanic, branch so that it doesn't interfere with the work of others.
