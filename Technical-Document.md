@@ -22,6 +22,7 @@ Unity Version: 2021.3.22f1
 |Grappler|Handles the grapple hook mechanics|Zachery Adams|Yes|
 |PlayerHitDetection|Resets the scene when the player is damaged|Christopher DePalma|Yes|
 |RotateArm|Handles the rotation of the arm as the player swings|Zachery Adams|Yes|
+|Turret|Handles the turret mechanics|Christopher DePalma|Yes|
 
 # Coding Guidlines
 None.
