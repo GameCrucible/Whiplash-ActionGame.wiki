@@ -35,6 +35,9 @@ Unity Version: 2021.3.22f1
 |SettingMenus|Handles settings menu functionality|Connor Touchet|Yes|
 |Turret|Handles the turret mechanics|Christopher DePalma|Yes|
 
+# UML Diagram
+![](https://github.com/GameCrucible/Whiplash-ActionGame/blob/main/UML%20Diagram.jpg?raw=true)
+
 # Coding Guidlines
 None.
 
