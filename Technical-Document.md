@@ -4,10 +4,13 @@ Unity Version: 2021.3.22f1
 
 # Asset List
 
+## Additional Help
+The grapple hook was made with help from this video: https://www.youtube.com/watch?v=Xgh4v1w5DxU
+
 ## Models
 | Name          | File Name     | Designer | Completed? |
 | ------------- | ------------- | -------- | ---------- |
-| Enemy Model | Enemy | ??? | Yes |
+| Enemy Model | Enemy | Sev Woodson | Yes |
 | Player Model | Player | Connor Touchet | Yes |
 | Turret Model | Turret_Enemy | Christopher DePalma | Yes |
 | Turret Projectile | Turret_Projectile | Christopher DePalma | Yes|
