@@ -15,24 +15,24 @@ Unity Version: 2021.3.22f1
 ## UI
 | Name          | File Name     | Designer | Completed? |
 | ------------- | ------------- | -------- | ---------- |
-| Game UI | UI | ??? | Yes |
-| Main Menu| Main Canvas | ??? | Yes |
+| Game UI | UI | Connor Touchet | Yes |
+| Main Menu| Main Canvas | Connor Touchet | Yes |
 
 # Class Assignments
 | Class Name | Description | Lead Designer | Completed? |
 | ---------- | ----------- | ------------- | ---------- |
 |EnemyDetect|Finds the player and fires at them|Christopher DePalma|Yes|
-|GameLoader|Applies player settings upon loading the game|???|Yes|
+|GameLoader|Applies player settings upon loading the game|Connor Touchet|Yes|
 |GrappleCollider|Handles the collision for the hook's line against enemies|Zachery Adams|Yes|
 |Grappler|Handles the grapple hook mechanics|Zachery Adams|Yes|
 |GrappleStrafe|Allows the player to strafe while grappled|Connor Touchet|Yes|
-|MainMenu|Handles main menu functionality|???|Yes|
+|MainMenu|Handles main menu functionality|Connor Touchet|Yes|
 |MouseLook|Allows the player to look around with the mouse|Connor Touchet|Yes|
 |PlayerHitDetection|Resets the scene when the player is damaged|Christopher DePalma|Yes|
 |PlayerMovement|Acts as a first-person player controller|Connor Touchet|Yes|
 |ProjectileDetection|Destroys the projectile when it contacts an object|Christopher DePalma|Yes|
 |RotateArm|Handles the rotation of the arm as the player swings|Zachery Adams|Yes|
-|SettingMenus|Handles settings menu functionality|???|Yes|
+|SettingMenus|Handles settings menu functionality|Connor Touchet|Yes|
 |Turret|Handles the turret mechanics|Christopher DePalma|Yes|
 
 # Coding Guidlines
