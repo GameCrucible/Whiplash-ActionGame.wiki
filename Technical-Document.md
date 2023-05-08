@@ -37,6 +37,7 @@ The grapple hook was made with help from this video: https://www.youtube.com/wat
 |RotateArm|Handles the rotation of the arm as the player swings|Zachery Adams|Yes|
 |SettingMenus|Handles settings menu functionality|Connor Touchet|Yes|
 |Turret|Handles the turret mechanics|Christopher DePalma|Yes|
+|DeathBorderHit|Resets the level if the player falls down|Connor Touchet|Yes|
 
 # UML Diagram
 ![](https://github.com/GameCrucible/Whiplash-ActionGame/blob/main/UML%20Diagram.jpg?raw=true)
