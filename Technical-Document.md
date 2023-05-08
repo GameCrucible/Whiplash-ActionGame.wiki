@@ -39,7 +39,7 @@ The grapple hook was made with help from this video: https://www.youtube.com/wat
 |Turret|Handles the turret mechanics|Christopher DePalma|Yes|
 |DeathBorderHit|Resets the level if the player falls down|Connor Touchet|Yes|
 |Coin|Handles the behavior of the coin as well as how it interacts with the player|Sev Woodson|Yes|
-|Score|Increments and decrements the score based on if a coin was picked up|Sev Woodson & Connor Touchet|Yes|
+|Score|Increments the score based on if a coin was picked up|Sev Woodson & Connor Touchet|Yes|
 
 # UML Diagram
 ![](https://github.com/GameCrucible/Whiplash-ActionGame/blob/main/UML%20Diagram.jpg?raw=true)
