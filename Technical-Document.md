@@ -1,7 +1,5 @@
 Unity Version: 2021.3.22f1
 
-# Put new code below this header, I'll import them to the table. Include your name, the class name, and what it does. Thank you!
-
 # Asset List
 
 ## Additional Help
