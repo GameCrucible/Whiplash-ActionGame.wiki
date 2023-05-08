@@ -45,7 +45,7 @@ The grapple hook was made with help from this video: https://www.youtube.com/wat
 |WinScreen|Script for the win screen that allows the player to restart the level or go to the main menu|Christopher DePalma|Yes|
 
 # UML Diagram
-![](https://github.com/GameCrucible/Whiplash-ActionGame/blob/main/UML%20Diagram.jpg?raw=true)
+![](https://raw.githubusercontent.com/GameCrucible/Whiplash-ActionGame/main/UMLDiagram.jpg)
 
 # Coding Guidlines
 None.
