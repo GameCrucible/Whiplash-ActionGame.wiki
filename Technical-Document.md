@@ -40,6 +40,9 @@ The grapple hook was made with help from this video: https://www.youtube.com/wat
 |DeathBorderHit|Resets the level if the player falls down|Connor Touchet|Yes|
 |Coin|Handles the behavior of the coin as well as how it interacts with the player|Sev Woodson|Yes|
 |Score|Increments the score based on if a coin was picked up|Sev Woodson & Connor Touchet|Yes|
+|PauseMenu|Allows the player to pause the game as well as return to the main menu|Zachery Adams|Yes|
+|WinCondition|Sends the player to the Win Screen upon triggering the specified object|Christopher DePalma|Yes|
+|WinScreen|Script for the win screen that allows the player to restart the level or go to the main menu|Christopher DePalma|Yes|
 
 # UML Diagram
 ![](https://github.com/GameCrucible/Whiplash-ActionGame/blob/main/UML%20Diagram.jpg?raw=true)
